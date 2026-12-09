@@ -1,5 +1,9 @@
 # ♠ Póker Texas Hold'em — Java + Rust
 
+[![Rust CI](https://github.com/BlackJoelGTX/poker/actions/workflows/rust.yml/badge.svg)](https://github.com/BlackJoelGTX/poker/actions/workflows/rust.yml)
+[![Java CI](https://github.com/BlackJoelGTX/poker/actions/workflows/java.yml/badge.svg)](https://github.com/BlackJoelGTX/poker/actions/workflows/java.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Dos implementaciones completas del mismo juego, pensadas para comparar y aprender:
 
 | | **Rust** (`poker-rust`) | **Java** (`poker-java`) |
@@ -177,6 +181,9 @@ Los tests de integración cubren:
 2. Side pots con all-ins repetidos sin crear ni destruir fichas.
 3. Equity en un board de empate forzado (50 %).
 4. Servidor real: conexión, reparto, acción del jugador y ganador.
+
+GitHub Actions ejecuta en cada push `cargo fmt --check`, `cargo clippy -D warnings`,
+`cargo test --all-targets`, los binarios y los 55 tests de Java con JavaFX real.
 
 ---
 
