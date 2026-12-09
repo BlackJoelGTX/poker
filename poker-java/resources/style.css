@@ -1,0 +1,400 @@
+/* ============================================================
+   Poker — tema oscuro de casino
+   ============================================================ */
+
+.app-root {
+    -fx-background-color: linear-gradient(to bottom, #12251c, #08130e);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* ---------- Cabecera ---------- */
+.header {
+    -fx-background-color: linear-gradient(to bottom, #1d3a2b, #10241a);
+    -fx-border-color: transparent transparent #c89b4a transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-padding: 12 22;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.45), 12, 0, 0, 4);
+}
+
+.brand {
+    -fx-text-fill: #f4e4b8;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1;
+}
+
+.brand-sub {
+    -fx-text-fill: #8fae9c;
+    -fx-font-size: 11px;
+}
+
+.game-info {
+    -fx-text-fill: #a8c4b1;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 6 14;
+    -fx-background-color: rgba(255,255,255,0.04);
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(216,180,90,0.25);
+    -fx-border-radius: 16;
+}
+
+.winner-banner {
+    -fx-text-fill: #1b2b20;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 30;
+    -fx-background-color: linear-gradient(to right, #d8b45a, #ffe6a0, #d8b45a);
+    -fx-background-radius: 30;
+    -fx-border-color: #fff4d0;
+    -fx-border-radius: 30;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(255,209,102,0.75), 26, 0, 0, 0);
+}
+
+.pot-label {
+    -fx-text-fill: #ffd166;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 6 14;
+    -fx-background-color: rgba(255, 209, 102, 0.09);
+    -fx-background-radius: 20;
+    -fx-border-color: rgba(255, 209, 102, 0.45);
+    -fx-border-radius: 20;
+}
+
+.pill {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 5 12;
+    -fx-background-radius: 20;
+}
+
+.pill-on  { -fx-text-fill: #b7f7c2; -fx-background-color: rgba(46, 160, 94, 0.22); }
+.pill-off { -fx-text-fill: #ffb3b3; -fx-background-color: rgba(200, 70, 70, 0.20); }
+
+/* ---------- Mesa ---------- */
+.table-stack { -fx-background-color: transparent; }
+
+.street-label {
+    -fx-text-fill: #d8b45a;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 3;
+}
+
+.turn-label {
+    -fx-text-fill: #d8e8dd;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.turn-label-mine {
+    -fx-text-fill: #ffd166;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(255,209,102,0.7), 10, 0, 0, 0);
+}
+
+.status-label {
+    -fx-text-fill: #a9c6b3;
+    -fx-font-size: 13px;
+}
+
+.table-rail {
+    -fx-fill: #2b1a12;
+    -fx-stroke: #c89b4a;
+    -fx-stroke-width: 7;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.75), 28, 0, 0, 10);
+}
+
+.table-felt {
+    -fx-fill: radial-gradient(center 40% 35%, radius 85%,
+        #12865a 0%, #0b6b45 45%, #06432d 100%);
+    -fx-stroke: #d8b45a;
+    -fx-stroke-width: 1.5;
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.6), 26, 0, 0, 0);
+}
+
+.deck-icon {
+    -fx-text-fill: #f6e9c8;
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 8, 0, 1, 2);
+}
+
+.timer-label {
+    -fx-text-fill: #7ce8a6;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Consolas", monospace;
+}
+
+.timer-low  { -fx-text-fill: #ff9f6b; }
+.timer-out  { -fx-text-fill: #ff6b6b; }
+
+.turn-progress {
+    -fx-pref-height: 8;
+    -fx-accent: #7ce8a6;
+    -fx-background-color: rgba(0,0,0,0.45);
+    -fx-background-radius: 6;
+    -fx-border-color: rgba(124,232,166,0.35);
+    -fx-border-radius: 6;
+}
+
+.turn-progress .bar {
+    -fx-background-color: linear-gradient(to right, #2f8f5b, #7ce8a6);
+    -fx-background-radius: 6;
+}
+
+.card-front, .card-placeholder, .card-back, .card-slot {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.55), 8, 0, 1, 3);
+}
+
+.card-placeholder {
+    -fx-background-color: #f8f5ec;
+    -fx-border-color: #333;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: #1b1b1b;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}
+
+/* ---------- Asientos ---------- */
+.seat {
+    -fx-background-color: linear-gradient(to bottom, rgba(12,32,23,0.96), rgba(6,18,12,0.96));
+    -fx-border-color: rgba(200,155,74,0.45);
+    -fx-border-width: 1.5;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 5;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 10, 0, 1, 3);
+}
+
+.seat-hero {
+    -fx-border-color: #ffd166;
+    -fx-border-width: 2.5;
+    -fx-background-color: linear-gradient(to bottom, rgba(36,58,38,0.98), rgba(12,28,17,0.98));
+}
+
+.seat-ai { -fx-border-style: dashed; }
+
+.seat-active {
+    -fx-border-color: #7ce8a6;
+    -fx-border-width: 3;
+    -fx-effect: dropshadow(gaussian, rgba(124,232,166,0.75), 18, 0, 0, 0);
+}
+
+.seat-winner {
+    -fx-border-color: #ffd166;
+    -fx-border-width: 3.5;
+    -fx-effect: dropshadow(gaussian, rgba(255,209,102,0.85), 22, 0, 0, 0);
+}
+
+.seat-avatar {
+    -fx-text-fill: #eaf4ed;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-pref-width: 24;
+    -fx-pref-height: 24;
+    -fx-background-color: linear-gradient(#3c6b4c, #20442e);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(216,180,90,0.55);
+    -fx-border-radius: 12;
+}
+
+.avatar-hero {
+    -fx-background-color: linear-gradient(#b8862f, #7d5716);
+    -fx-text-fill: #fff8e0;
+}
+
+.avatar-ai {
+    -fx-background-color: linear-gradient(#3a5f83, #1f3d59);
+    -fx-border-color: rgba(140,190,230,0.6);
+}
+
+.seat-name {
+    -fx-text-fill: #f2f5f0;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.seat-chips {
+    -fx-text-fill: #ffd166;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.seat-bet {
+    -fx-text-fill: #ffe9a8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-background-color: rgba(255,209,102,0.16);
+    -fx-background-radius: 10;
+    -fx-padding: 1 6;
+}
+
+.seat-badge {
+    -fx-text-fill: #1b2b20;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-background-color: #d8b45a;
+    -fx-background-radius: 8;
+    -fx-padding: 1 5;
+}
+
+.seat-on-clock {
+    -fx-background-color: linear-gradient(to bottom, rgba(22,58,38,0.98), rgba(9,26,17,0.98));
+}
+
+.seat-timer {
+    -fx-text-fill: #7ce8a6;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Consolas", monospace;
+}
+
+.seat-timer-low { -fx-text-fill: #ff9f6b; }
+
+.seat-timer-bar {
+    -fx-pref-height: 5;
+    -fx-accent: #7ce8a6;
+    -fx-background-color: rgba(0,0,0,0.5);
+    -fx-background-radius: 4;
+}
+
+.seat-timer-bar .bar {
+    -fx-background-color: linear-gradient(to right, #2f8f5b, #7ce8a6);
+    -fx-background-radius: 4;
+}
+
+/* ---------- Registro ---------- */
+.sidebar {
+    -fx-background-color: rgba(8,20,14,0.92);
+    -fx-border-color: rgba(200,155,74,0.25) transparent transparent transparent;
+    -fx-border-width: 2 0 0 0;
+    -fx-padding: 12 8;
+}
+
+.sidebar-title {
+    -fx-text-fill: #d8b45a;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 2;
+    -fx-padding: 0 0 6 8;
+}
+
+.log-list {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.log-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #c3d6c8;
+    -fx-font-size: 11.5px;
+    -fx-padding: 3 8;
+    -fx-wrap-text: true;
+}
+
+.log-cell:odd { -fx-background-color: rgba(255,255,255,0.025); }
+.log-cell:filled:hover { -fx-background-color: rgba(255,255,255,0.06); }
+
+.log-info   { -fx-text-fill: #a9c6b3; }
+.log-action { -fx-text-fill: #cfe8d6; }
+.log-show   { -fx-text-fill: #9fc4e8; }
+.log-me     { -fx-text-fill: #ffd166; -fx-font-weight: bold; }
+.log-win    { -fx-text-fill: #7ce8a6; -fx-font-weight: bold; }
+
+/* ---------- Barra de acciones ---------- */
+.action-bar {
+    -fx-background-color: linear-gradient(to top, #1d3a2b, #10241a);
+    -fx-border-color: #c89b4a transparent transparent transparent;
+    -fx-border-width: 2 0 0 0;
+    -fx-padding: 14 20;
+}
+
+.action-button {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 18;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 6, 0, 1, 2);
+}
+
+.action-button:hover { -fx-opacity: 0.88; }
+.action-button:pressed { -fx-translate-y: 1; }
+
+.action-button:disabled {
+    -fx-opacity: 0.35;
+    -fx-cursor: default;
+}
+
+.btn-fold  { -fx-background-color: linear-gradient(#8a3a3a, #5e2020); }
+.btn-call  { -fx-background-color: linear-gradient(#2f8f5b, #1c633c); }
+.btn-raise { -fx-background-color: linear-gradient(#3a72a8, #224a70); }
+.btn-allin { -fx-background-color: linear-gradient(#b8862f, #7d5716); }
+
+.raise-field {
+    -fx-background-color: #0b1c13;
+    -fx-text-fill: #ffd166;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-border-color: #c89b4a;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8;
+}
+
+.raise-hint {
+    -fx-text-fill: #8fae9c;
+    -fx-font-size: 11px;
+}
+
+/* ---------- Diálogos ---------- */
+.dialog-content {
+    -fx-background-color: linear-gradient(#173325, #0b1c13);
+    -fx-padding: 24;
+}
+
+.dialog-content > .label:first-child {
+    -fx-text-fill: #f4e4b8;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.field-caption {
+    -fx-text-fill: #d8b45a;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 2;
+}
+
+.dialog-note {
+    -fx-text-fill: #8fae9c;
+    -fx-font-size: 11px;
+    -fx-padding: 0 0 6 0;
+}
+
+.dialog-field {
+    -fx-background-color: #0b1c13;
+    -fx-text-fill: #e8f2ea;
+    -fx-border-color: rgba(200,155,74,0.55);
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 9;
+}
+
+/* ---------- Barras de desplazamiento ---------- */
+.list-view .scroll-bar:vertical .track { -fx-background-color: #0b1c13; }
+.list-view .scroll-bar:vertical .thumb {
+    -fx-background-color: #c89b4a;
+    -fx-background-radius: 6;
+}

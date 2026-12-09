@@ -1,0 +1,8 @@
+﻿[package]
+name = "poker-rust"
+version = "0.2.0"
+edition = "2024"
+description = "Texas Hold'em poker engine, server, terminal client, and simulator in Rust"
+license = "MIT"
+
+[dependencies]

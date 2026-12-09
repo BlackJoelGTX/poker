@@ -1,0 +1,23 @@
+# Rust
+
+target/
+**/*.rs.bk
+*.pdb
+
+# Java
+out/
+*.class
+javafx-sdk-*/
+
+# IDE y sistema
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Empaquetados
+*.zip
+*.tar.gz
